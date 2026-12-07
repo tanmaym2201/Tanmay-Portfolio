@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Tanmay Mishra — MCA student and Java backend developer. Explore projects, skills, and experience.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Tanmay Mishra | Java Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Tanmay Mishra home"><span class="brand-mark">TM</span><span>Tanmay<span
+            class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false"
+        aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a
+          href="#contact">Contact</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light theme"><span
+            class="theme-icon" aria-hidden="true">☼</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Available for opportunities</p>
+        <p class="hero-kicker">Hello, I'm</p>
+        <h1>Tanmay <span>Mishra.</span></h1>
+        <h2>Java Developer <span class="muted">·</span> Backend-focused Engineer</h2>
+        <p class="hero-description">I’m an MCA student who enjoys building reliable applications, designing REST APIs,
+          and solving problems with Java. I’m currently gaining hands-on industry experience as a Java Development
+          Intern.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore Projects <span aria-hidden="true">↗</span></a>
+          <button class="button button-secondary" type="button" id="openResume">View / Download Resume <span
+              aria-hidden="true">↗</span></button>
+        </div>
+        <div class="hero-meta">
+          <div><span class="meta-label">EDUCATION</span><strong>MCA · SGSITS, Indore</strong></div>
+          <div><span class="meta-label">CURRENT ROLE</span><strong>Java Development Intern</strong></div>
+          <div><span class="meta-label">FOCUS</span><strong>Java · Spring Boot · SQL</strong></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Developer profile illustration">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="profile-top"><span class="window-dot"></span><span class="window-dot"></span><span
+              class="window-dot"></span><span class="profile-file">developer.java</span></div>
+          <div class="code-lines">
+            <p><span class="code-purple">public class</span> <span class="code-yellow">Developer</span> {</p>
+            <p class="indent"><span class="code-purple">String</span> name = <span class="code-green">"Tanmay"</span>;
+            </p>
+            <p class="indent"><span class="code-purple">String</span> focus = <span class="code-green">"Backend"</span>;
+            </p>
+            <p class="indent"><span class="code-purple">String[]</span> skills = {</p>
+            <p class="indent2"><span class="code-green">"Java"</span>, <span class="code-green">"Spring Boot"</span>,
+            </p>
+            <p class="indent2"><span class="code-green">"SQL"</span>, <span class="code-green">"REST APIs"</span></p>
+            <p class="indent">};</p>
+            <p class="indent"><span class="code-purple">boolean</span> learning = <span class="code-orange">true</span>;
+            </p>
+            <p>}</p>
+          </div>
+          <div class="profile-bottom"><span class="pulse"></span> Building. Learning. Improving.</div>
+        </div>
+        <div class="floating-chip chip-java">☕ Java</div>
+        <div class="floating-chip chip-spring">✳ Spring Boot</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+        <h2>Building with purpose.<br><span class="gradient-text">Learning every day.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-main">
+          <p class="lead">I’m Tanmay Mishra, a Master of Computer Applications (MCA) student from Indore, focused on
+            Java development and backend engineering.</p>
+          <p>I enjoy turning ideas into practical software. My learning journey includes Core Java, object-oriented
+            programming, SQL, REST APIs, and Spring Boot. I also explore frontend technologies to understand how
+            complete web applications work.</p>
+          <p>Through academic projects and my Java Development Internship at Saiket Systems, I’m working to strengthen
+            my development workflow, problem-solving skills, and ability to write clean, maintainable code.</p>
+        </div>
+        <aside class="about-note">
+          <span class="note-icon">✦</span>
+          <h3>What drives me</h3>
+          <p>Writing understandable code, learning by building, and creating software that solves real problems.</p>
+          <div class="note-line"></div><span class="note-caption">INDORE, MADHYA PRADESH, INDIA</span>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">MY TOOLKIT</p>
+        <h2>Skills & <span class="gradient-text">technologies.</span></h2>
+        <p class="section-intro">Technologies I have worked with and continue to strengthen through practice and
+          projects.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <div class="skill-icon">⌘</div>
+          <h3>Frontend</h3>
+          <p>Building clean, responsive user interfaces.</p>
+          <div class="tag-list"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React (Learning)</span>
+          </div>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icon">⌁</div>
+          <h3>Backend & Databases</h3>
+          <p>Developing application logic and working with data.</p>
+          <div class="tag-list"><span>Java</span><span>Spring Boot</span><span>REST
+              APIs</span><span>JDBC</span><span>MySQL</span><span>Hibernate / JPA</span></div>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icon">⌘</div>
+          <h3>Programming & Tools</h3>
+          <p>Core programming concepts and development workflow.</p>
+          <div class="tag-list"><span>Core
+              Java</span><span>C</span><span>C++</span><span>SQL</span><span>Git</span><span>GitHub</span><span>Eclipse</span>
+          </div>
+        </article>
+      </div>
+      <p class="skills-note">Skill levels are intentionally not represented as percentages. This list reflects my
+        current learning and hands-on practice.</p>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading section-heading-row">
+        <div>
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>Projects I've <span class="gradient-text">built.</span></h2>
+        </div>
+        <p class="section-intro">Academic and practice projects that help me apply concepts through code.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-art petzy-art"><span class="art-symbol">P</span><span class="art-label">PET CARE
+              PLATFORM</span><span class="art-paw">✦</span></div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-type">MCA PROJECT</span><span class="project-number">01 /
+                03</span></div>
+            <h3>Petzy — Online Pet Care</h3>
+            <p>An appointment scheduling website that helps pet owners connect with veterinary consultation and grooming
+              services, with pet health information in one place.</p>
+            <div class="tag-list"><span>Java</span><span>Spring
+                Boot</span><span>MySQL</span><span>JPA</span><span>HTML/CSS</span></div>
+            <div class="project-actions"><button class="text-button project-details" data-project="petzy">Project
+                Details <span>↗</span></button></div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-art threads-art"><span class="thread-orbit"></span><span class="art-symbol">T</span><span
+              class="art-label">CONCURRENCY PRACTICE</span></div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-type">SYSTEMS PROGRAMMING</span><span
+                class="project-number">02 / 03</span></div>
+            <h3>Multithreaded C Program</h3>
+            <p>A hands-on C programming project built to understand process execution, multiple threads,
+              synchronization, and operating-system scheduling concepts.</p>
+            <div class="tag-list"><span>C</span><span>Threads</span><span>Synchronization</span><span>Operating
+                Systems</span></div>
+            <div class="project-actions"><button class="text-button project-details" data-project="threads">Project
+                Details <span>↗</span></button></div>
+          </div>
+        </article>
+        <article class="project-card project-card-soon">
+          <div class="project-art api-art"><span class="api-bracket">{ }</span><span class="art-label">JAVA
+              DEVELOPMENT</span></div>
+          <div class="project-content">
+            <div class="project-topline"><span class="project-type">IN PROGRESS</span><span class="project-number">03 /
+                03</span></div>
+            <h3>Java Backend Practice</h3>
+            <p>Building practical backend skills with Java, Spring Boot, SQL, and REST API development. More project
+              details will be added as the work progresses.</p>
+            <div class="tag-list"><span>Java</span><span>Spring Boot</span><span>SQL</span><span>REST APIs</span></div>
+            <div class="project-actions"><button class="text-button project-details" data-project="backend">Project
+                Details <span>↗</span></button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Have a project<br>or opportunity in <span class="gradient-text">mind?</span></h2>
+          <p class="contact-copy">I’m open to learning opportunities, internships, and entry-level Java/backend
+            development roles. Feel free to reach out.</p>
+          <div class="social-links"><a href="https://github.com/tanmaym2201" target="_blank"
+              rel="noopener noreferrer">GitHub <span>↗</span></a><a
+              href="https://www.linkedin.com/in/tanmay-mishra-875890388" target="_blank"
+              rel="noopener noreferrer">LinkedIn <span>↗</span></a><a href="mailto:tanmaym55h@gmail.com">Email
+              <span>↗</span></a></div>
+        </div>
+        <form class="contact-form" id="contactForm" action="https://formsubmit.co/tanmaym55h@gmail.com" method="POST"
+          novalidate>
+          <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name"
+            autocomplete="name" required minlength="2">
+          <label for="email">Email address</label><input id="email" name="email" type="email"
+            placeholder="you@example.com" autocomplete="email" required>
+          <label for="message">Message</label><textarea id="message" name="message" rows="4"
+            placeholder="Tell me a little about it..." required minlength="10"></textarea>
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden aria-hidden="true">
+          <button class="button button-primary" type="submit">Send Message <span>↗</span></button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand" href="#home"><span
+          class="brand-mark">TM</span><span>Tanmay<span class="brand-dot">.</span></span></a>
+      <p>Designed & built by Tanmay Mishra · <span id="year"></span></p><a href="#home" class="back-top">Back to top
+        ↑</a>
+    </div>
+  </footer>
+
+  <!-- Resume preview: edit the details here and add your actual PDF path to enable download. -->
+  <dialog class="modal" id="resumeModal" aria-labelledby="resumeTitle">
+    <div class="modal-panel resume-panel">
+      <div class="modal-header"><span class="eyebrow">RESUME PREVIEW</span><button class="modal-close" data-close
+          aria-label="Close resume preview">×</button></div>
+      <div class="resume-content" id="resumeContent">
+        <p class="resume-overline">JAVA DEVELOPER · MCA STUDENT</p>
+        <h2 id="resumeTitle">Tanmay Mishra</h2>
+        <p class="resume-contact">Indore, Madhya Pradesh, India · tanmaym55h@gmail.com · +91-9770223908</p>
+        <hr>
+        <h3>Profile</h3>
+        <p>MCA student focused on Java and backend development, with hands-on practice in Core Java, Spring Boot, SQL,
+          REST APIs, and application development.</p>
+        <h3>Education</h3>
+        <p><strong>Master of Computer Applications (MCA)</strong><br>Shri Govindram Seksaria Institute of Technology and
+          Science (SGSITS), Indore</p>
+        <p><strong>Bachelor's Degree in Mathematics</strong><br> Institution :P.M.B Gujrati Science Collage,Indore</p>
+        <h3>Experience</h3>
+        <p><strong>Java Development Intern — Saiket Systems</strong><br>December 2026 – Present<br>Working on Java
+          development tasks and building practical software development experience. Add verified task details and
+          outcomes here.</p>
+        <h3>Projects</h3>
+        <p><strong>Petzy — Online Pet Care Platform:</strong> Appointment scheduling platform concept for veterinary
+          consultation and grooming services, using Java, Spring Boot, JPA, MySQL, and HTML/CSS.</p>
+        <p><strong>Multithreaded C Program:</strong> Practice project exploring multithreading, synchronization, and
+          operating-system concepts.</p>
+        <h3>Technical Skills</h3>
+        <p>Java, Spring Boot, SQL, MySQL, REST APIs, JDBC, Hibernate/JPA, C, C++, HTML, CSS, JavaScript, Git, GitHub.
+        </p>
+        <h3>Certifications & Achievements</h3>
+        <p>• NCC 'B' & 'C' Certificate – National Cadet Corps (NCC)</p>
+        <p>• Application Development and Mobile Web – NCVET</p>
+        <p>• C & C++ Programming – Itronix Solutions</p>
+        <p>• Communication Skills – TCS iON</p>
+        <p>• Drone Pilot License – DGCA Authorized</p>
+      </div>
+      <div class="resume-actions"><button class="button button-primary" id="printResume" type="button">Print / Save as
+          PDF</button><a class="button button-secondary" id="resumeDownload" href="resume.pdf" download>Download PDF</a>
+      </div>
+      <p class="form-hint">Replace the sample contact/education fields and add your own resume.pdf before publishing.
+      </p>
+    </div>
+  </dialog>
+
+  <dialog class="modal" id="projectModal" aria-labelledby="projectModalTitle">
+    <div class="modal-panel">
+      <div class="modal-header"><span class="eyebrow">PROJECT DETAILS</span><button class="modal-close" data-close
+          aria-label="Close project details">×</button></div>
+      <div id="projectModalBody"></div>
+      <div class="modal-footer"><button class="button button-primary" data-close type="button">Close</button></div>
+    </div>
+  </dialog>
+</body>
+
+</html>
