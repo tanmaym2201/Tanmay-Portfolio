@@ -4,7 +4,7 @@ A sleek, responsive, mobile-first personal portfolio for **Tanmay Mishra**, an M
 
 ## Overview
 
-This portfolio introduces Tanmay's education, current Java Development Internship, technical skills, projects, and contact information. It is built with semantic HTML, modern CSS, and vanilla JavaScript — with no frontend framework or build process.
+This is portfolio introduces Tanmay's education, current Java Development Internship, technical skills, projects, and contact information. It is built with semantic HTML, modern CSS, and vanilla JavaScript — with no frontend framework or build process.
 
 > Update all placeholder contact details, repository URLs, resume information, and project links before publishing.
 
